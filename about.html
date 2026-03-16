@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Dinesh — Full-Stack Developer. Learn my story, experience, education, and values." />
+  <title>About — Dinesh</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <body oncontextmenu="return false"></body>
+
+<div id="preloader"><div class="preloader-logo">DK</div><div class="preloader-bar"></div></div>
+
+<div class="mesh-bg" aria-hidden="true">
+  <div class="mesh-orb orb-1"></div><div class="mesh-orb orb-2"></div>
+  <div class="mesh-orb orb-3"></div><div class="mesh-orb orb-4"></div>
+</div>
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- NAVBAR -->
+<nav id="mainNav" class="navbar navbar-expand-lg" aria-label="Main navigation">
+  <div class="container">
+    <a class="nav-logo" href="index.html">Dinesh</a>
+    <div class="d-flex align-items-center gap-2 order-lg-3">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+        <i class="bi bi-sun-fill" id="themeIcon"></i>
+      </button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+        <span class="navbar-toggler-icon"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse order-lg-2" id="navCollapse">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-page="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html" data-page="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html" data-page="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html" data-page="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta nav-link ripple-host d-none d-lg-flex align-items-center gap-1">
+        <i class="bi bi-lightning-charge-fill"></i> Hire Me
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ PAGE HERO ═══ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-reveal="fade">The Human Behind the Code</div>
+        <h1 class="section-title" style="font-size:clamp(2.5rem,6vw,4.5rem)" data-reveal="up" data-delay="1">
+          Driven by<br><span class="accent">curiosity,</span><br>fuelled by craft.
+        </h1>
+        <div style="width:50px;height:3px;background:var(--grad-aurora);border-radius:2px;margin:1.5rem 0" data-reveal="fade" data-delay="2"></div>
+        <p class="section-lead" data-reveal="up" data-delay="2">
+          I'm Dinesh — a Software developer and UI/UX designer who believes great software is both a science and an art. I've spent 5+ years building products that millions of people use every day.
+        </p>
+        <p class="section-lead mt-3" data-reveal="up" data-delay="3">
+          Outside code, I'm obsessed with typography, specialty coffee, jazz piano, and hiking trails above 10,000 feet. These aren't just hobbies — they inform how I think about design, rhythm, and endurance.
+        </p>
+        <div class="d-flex gap-3 flex-wrap mt-4" data-reveal="up" data-delay="4">
+          <a href="Ui_ux Dinesh_2026 (3).pdf" class="btn-aurora ripple-host" download>
+            <i class="bi bi-file-earmark-arrow-down"></i> Download Resume
+          </a>
+          <a href="portfolio.html" class="btn-ghost ripple-host">
+            <i class="bi bi-grid-3x3-gap"></i> See My Work
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-6" data-reveal="zoom" data-delay="2">
+        <div class="glass p-4 p-lg-5">
+          <!-- Personality tags -->
+          <div class="d-flex flex-wrap gap-2 mb-4">
+            <span style="background:rgba(45,212,192,.1);border:1px solid rgba(45,212,192,.25);border-radius:var(--r-full);padding:.3rem .9rem;font-size:.78rem;font-weight:600;color:var(--clr-teal)">🧠 Systems Thinker</span>
+            <span style="background:rgba(167,139,250,.1);border:1px solid rgba(167,139,250,.25);border-radius:var(--r-full);padding:.3rem .9rem;font-size:.78rem;font-weight:600;color:var(--clr-lavender)">🎨 Design-Obsessed</span>
+            <span style="background:rgba(255,107,107,.1);border:1px solid rgba(255,107,107,.25);border-radius:var(--r-full);padding:.3rem .9rem;font-size:.78rem;font-weight:600;color:var(--clr-coral)">🔥 Fast Shipper</span>
+            <span style="background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.25);border-radius:var(--r-full);padding:.3rem .9rem;font-size:.78rem;font-weight:600;color:var(--clr-amber)">☕ Coffee-Powered</span>
+          </div>
+
+          <!-- Mini stat grid -->
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="glass-inset p-3 rounded-3 text-center">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:900;font-style:italic;background:var(--grad-aurora);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1">12+</div>
+                <div style="color:var(--clr-text3);font-size:.78rem;margin-top:.2rem">Projects Shipped</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-inset p-3 rounded-3 text-center">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:900;font-style:italic;background:var(--grad-warm);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1">2+</div>
+                <div style="color:var(--clr-text3);font-size:.78rem;margin-top:.2rem">Years Experience</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-inset p-3 rounded-3 text-center">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:900;font-style:italic;background:var(--grad-cool);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1">30+</div>
+                <div style="color:var(--clr-text3);font-size:.78rem;margin-top:.2rem">Happy Clients</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="glass-inset p-3 rounded-3 text-center">
+                <div style="font-family:var(--font-serif);font-size:2rem;font-weight:900;font-style:italic;background:var(--grad-teal);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1">∞</div>
+                <div style="color:var(--clr-text3);font-size:.78rem;margin-top:.2rem">Coffees Consumed</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tech Stack -->
+          <div class="mt-4">
+            <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--clr-text3);margin-bottom:.75rem">Core Stack</div>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">Node.js</span>
+              <span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">SQL</span>
+              <span class="tag">Figma</span><span class="tag">Bootstrap</span>
+              <span class="tag">Tailwind</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COUNTERS ═══ -->
+<section style="padding:4rem 0;position:relative;z-index:1">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-6 col-md-3" data-reveal="up" data-delay="1">
+        <div class="glass p-4 text-center">
+          <div class="counter-wrap justify-content-center">
+            <span class="counter-num" data-counter data-target="12" data-suffix="">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label"><i class="bi bi-folder2-open me-1"></i>Projects Done</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-reveal="up" data-delay="2">
+        <div class="glass p-4 text-center">
+          <div class="counter-wrap justify-content-center">
+            <span class="counter-num" data-counter data-target="30" data-suffix="">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label"><i class="bi bi-people me-1"></i>Clients Served</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-reveal="up" data-delay="3">
+        <div class="glass p-4 text-center">
+          <div class="counter-wrap justify-content-center">
+            <span class="counter-num" data-counter data-target="2" data-suffix="">0</span>
+            <span class="counter-suffix">+ Yrs</span>
+          </div>
+          <div class="counter-label"><i class="bi bi-briefcase me-1"></i>Experience</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-reveal="up" data-delay="4">
+        <div class="glass p-4 text-center">
+          <div class="counter-wrap justify-content-center">
+            <span class="counter-num" data-counter data-target="12" data-suffix="">0</span>
+            <span class="counter-suffix">+</span>
+          </div>
+          <div class="counter-label"><i class="bi bi-award me-1"></i>Awards Won</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TIMELINE ═══ -->
+<section style="padding:5rem 0;position:relative;z-index:1">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Experience -->
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-reveal="fade">Career</div>
+        <h2 class="section-title mb-4" data-reveal="up" data-delay="1">Work <span class="accent">Experience</span></h2>
+        <div class="timeline-wrap">
+
+          <div class="t-item" data-reveal="up" data-delay="1">
+            <div class="t-dot"></div>
+            <div class="t-date">2025 — Till Now</div>
+            <div class="t-role">Full Stack Developer</div>
+            <div class="t-org"><i class="bi bi-building me-1"></i>Coimbatore - Remote</div>
+            <div class="t-desc">A passionate Full Stack Developer with hands-on experience in building scalable web applications from front-end to back-end. Skilled in designing responsive user interfaces, developing secure APIs, and managing databases while ensuring clean, efficient, and maintainable code.</div>
+          </div>
+
+          <div class="t-item" data-reveal="up" data-delay="1">
+            <div class="t-dot"></div>
+            <div class="t-date">2024 — 2025</div>
+            <div class="t-role">UI/UX Designer - Intern</div>
+            <div class="t-org"><i class="bi bi-building me-1"></i>Banglore - Remote</div>
+            <div class="t-desc">With a growing interest in design and user experience, I transitioned into the tech domain as a UI/UX Design Intern at Intellipaat. Here, I learned to translate user needs into intuitive digital interfaces and worked on real time design projects.</div>
+          </div>
+
+          <div class="t-item" data-reveal="up" data-delay="2">
+            <div class="t-dot"></div>
+            <div class="t-date">2021 — 2024</div>
+            <div class="t-role">Technical Service Engineer</div>
+            <div class="t-org"><i class="bi bi-building me-1"></i>Coimbatore</div>
+            <div class="t-desc">Moved into a more client-focused technical role at Venus Sorting Technologies, where I handled installation, troubleshooting, and customer support for advanced sorting systems. This experience strengthened my problem solving skills and improved my communication with cross functional teams.</div>
+          </div>
+
+          <div class="t-item" data-reveal="up" data-delay="3">
+            <div class="t-dot"></div>
+            <div class="t-date">2014 — 2017</div>
+            <div class="t-role">Engineer Trainee</div>
+            <div class="t-org"><i class="bi bi-building me-1"></i>Coimbatore</div>
+            <div class="t-desc">Started my professional journey at Pricol Ltd, where I gained hands-on experience in core engineering processes and industrial systems. This role helped me build strong technical fundamentals and understand real world manufacturing environments.</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-reveal="fade">Learning</div>
+        <h2 class="section-title mb-4" data-reveal="up" data-delay="1">Education & <span class="accent">Certifications</span></h2>
+        <div class="timeline-wrap">
+
+          <div class="t-item" data-reveal="up" data-delay="1">
+            <div class="t-dot"></div>
+            <div class="t-date">2011 — 2013</div>
+            <div class="t-role">Diploma in Electronics and Communication Engineering</div>
+            <div class="t-org"><i class="bi bi-mortarboard me-1"></i>Nachimuthu Polytechnic College, Pollachi.</div>
+            <div class="t-desc">I completed my Diploma in Electronics and Communication Engineering (ECE), where I built a strong foundation in core electronics, circuit design, communication systems, and practical technical skills. This phase of my education helped me develop hands-on experience and a deep understanding of engineering fundamentals.</div>
+          </div>
+
+          <div class="t-item" data-reveal="up" data-delay="2">
+            <div class="t-dot"></div>
+            <div class="t-date">2019 - 2023</div>
+            <div class="t-role">B.E in Electronics and Communication Engineering</div>
+            <div class="t-org"><i class="bi bi-mortarboard me-1"></i>Government College Of Technology, Coimbatore</div>
+            <div class="t-desc">With a growing interest in technology beyond hardware, I transitioned into the software domain and evolved as a Full Stack Developer. Today, I combine my engineering fundamentals with modern web technologies to design and develop scalable, user focused digital solutions bridging the gap between technical depth and innovative software development.</div>
+          </div>
+
+          <div class="t-item" data-reveal="up" data-delay="3">
+            <div class="t-dot"></div>
+            <div class="t-date">2024 - 2025</div>
+            <div class="t-role">IIT UI/UX Design Professional Certificate</div>
+            <div class="t-org"><i class="bi bi-mortarboard me-1"></i>Intellipaat Software Solutions Pvt Ltd.</div>
+            <div class="t-desc">End-to-end UX methodology: discovery, wireframing, prototyping, usability testing, and accessibility-first design principles.</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VISION & MISSION ═══ -->
+<section style="padding:3rem 0 6rem;position:relative;z-index:1">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-eyebrow justify-content-center" data-reveal="fade">Philosophy</div>
+      <h2 class="section-title" data-reveal="up" data-delay="1">Vision & <span class="accent">Mission</span></h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6" data-reveal="left">
+        <div class="glass p-4 p-lg-5 h-100">
+          <div style="font-size:2.5rem;margin-bottom:1rem">🌌</div>
+          <h4 style="font-family:var(--font-serif);font-weight:700;margin-bottom:1rem">Vision</h4>
+          <p style="color:var(--clr-text2);line-height:1.85">
+            A web where every interaction feels effortless and every product serves a genuine human need. I believe technology should reduce friction, not create it — and beautiful design is not a luxury but a form of respect for the user.
+          </p>
+          <p style="color:var(--clr-text2);line-height:1.85;margin-top:1rem">
+            I want to be part of the generation of builders who raise the standard — who refuse to ship mediocre work and who treat performance and accessibility as non-negotiables, not afterthoughts.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6" data-reveal="right">
+        <div class="glass p-4 p-lg-5 h-100">
+          <div style="font-size:2.5rem;margin-bottom:1rem">🎯</div>
+          <h4 style="font-family:var(--font-serif);font-weight:700;margin-bottom:1rem">Mission</h4>
+          <p style="color:var(--clr-text2);line-height:1.85">
+            To partner with ambitious founders, teams, and brands to build products that genuinely change how people work and live — with meticulous attention to engineering quality, design craft, and measurable business outcomes.
+          </p>
+          <p style="color:var(--clr-text2);line-height:1.85;margin-top:1rem">
+            Every engagement I take on gets the same commitment: deep thinking up front, fast and transparent execution, and an obsessive eye for quality from first wireframe to production deploy.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="footer-brand">Dinesh</div>
+        <p class="footer-tagline">Designer & Software developer.<br>Strong, powerful, growth-oriented brand feel.</p>
+        <div class="social-strip mt-3">
+          <a href="https://github.com/dineshkarthi209-crypto" class="social-icon"><i class="bi bi-github"></i></a>
+          <a href="www.linkedin.com/in/dineshkumar-arumugam-965335242" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          <a href="https://dribbble.com/Dineshkumar2704" class="social-icon"><i class="bi bi-dribbble"></i></a>
+          <a href="https://www.behance.net/dineshkarthi5" class="social-icon"><i class="bi bi-behance"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2 ms-lg-auto">
+        <div class="footer-heading">Pages</div>
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="about.html" class="footer-link">About</a>
+        <a href="portfolio.html" class="footer-link">Portfolio</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+      </div>
+      <div class="col-lg-3">
+        <div class="footer-heading">Contact</div>
+        <p class="footer-link"><i class="bi bi-envelope me-2"></i>dineshkarthi209@gmail.com</p>
+        <p class="footer-link"><i class="bi bi-telephone me-2"></i>+91-9500558896</p>
+        <p class="footer-link"><i class="bi bi-geo-alt me-2"></i>Tirupur, Tamilnadu - India.</p>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3 align-items-center">
+      <p style="color:var(--clr-text3);font-size:.82rem;margin:0">© 2026 Dinesh. All rights reserved.</p>
+      <p style="color:var(--clr-text3);font-size:.82rem;margin:0">Crafted with <span class="highlight-coral">♥</span> and inspired innovation.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

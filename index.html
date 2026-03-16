@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Dinesh — Full-Stack Developer & Creative Designer crafting aurora-class digital experiences." />
+  <meta name="keywords"
+    content="portfolio, full stack developer, UI/UX designer, creative, freelancer, web developer" />
+  <meta name="author" content="Dinesh" />
+  <meta property="og:title" content="Dinesh | Creative Developer" />
+  <meta property="og:description" content="Award-winning full-stack developer and designer based in NYC." />
+  <meta property="og:type" content="website" />
+  <title>Dinesh — Creative Developer</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <body oncontextmenu="return false"></body>
+
+  <!-- ── PRELOADER ─────────────────────────────────────────────── -->
+  <div id="preloader" role="status" aria-label="Loading">
+    <div class="preloader-logo">DK</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- ── MESH BACKGROUND ───────────────────────────────────────── -->
+  <div class="mesh-bg" aria-hidden="true">
+    <div class="mesh-orb orb-1"></div>
+    <div class="mesh-orb orb-2"></div>
+    <div class="mesh-orb orb-3"></div>
+    <div class="mesh-orb orb-4"></div>
+  </div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════════════════════════ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg" aria-label="Main navigation">
+    <div class="container">
+      <a class="nav-logo" href="index.html">Dinesh</a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <!-- Theme toggle -->
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+          <i class="bi bi-sun-fill" id="themeIcon"></i>
+        </button>
+        <!-- Mobile toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse"
+          aria-controls="navCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navCollapse">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html" data-page="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" data-page="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html" data-page="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" data-page="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta nav-link ripple-host d-none d-lg-flex align-items-center gap-1">
+          <i class="bi bi-lightning-charge-fill"></i> Hire Me
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Hero section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- ── Left: Copy ── -->
+        <div class="col-lg-6">
+          <div class="hero-eyebrow" data-reveal="fade">
+            <span class="dot" aria-hidden="true"></span>
+            Open to new projects — Remote/WFO
+          </div>
+
+          <h1 class="hero-headline" data-reveal="up" data-delay="1">
+            <span class="line">Crafting</span>
+            <span class="line italic-accent">digital</span>
+            <span class="line">experiences</span>
+          </h1>
+
+          <div class="typing-wrapper" data-reveal="up" data-delay="2">
+            <span style="color:var(--clr-text3);font-size:.9em">I am a</span>
+            <span class="typed-text" id="typed"
+              data-words='["Software Developer","UI/UX Designer","Creative Coder","Problem Solver","Open Source Builder"]'>Full-Stack
+              Developer</span>
+            <span class="cursor-blink" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-bio" data-reveal="up" data-delay="3">
+            I design and engineer beautiful, performant web products — from pixel-perfect interfaces to rock solid
+            back end systems. 2+ years, 12+ shipped products, zero compromises.
+          </p>
+
+          <div class="hero-actions" data-reveal="up" data-delay="4">
+            <a href="portfolio.html" class="btn-aurora ripple-host">
+              <i class="bi bi-grid-3x3-gap-fill"></i>
+              View Portfolio
+            </a>
+            <a href="contact.html" class="btn-ghost ripple-host">
+              <i class="bi bi-chat-square-dots"></i>
+              Let's Talk
+            </a>
+          </div>
+
+          <div class="social-strip" data-reveal="up" data-delay="5">
+            <span class="label">Follow</span>
+            <span class="divider"></span>
+            <a href="https://github.com/dineshkarthi209-crypto" class="social-icon" aria-label="GitHub"
+              title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="www.linkedin.com/in/dineshkumar-arumugam-965335242" class="social-icon" aria-label="LinkedIn"
+              title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://x.com/DineshKart92533" class="social-icon" aria-label="X / Twitter" title="X"><i
+                class="bi bi-twitter-x"></i></a>
+            <a href="https://dribbble.com/Dineshkumar2704" class="social-icon" aria-label="Dribbble" title="Dribbble"><i
+                class="bi bi-dribbble"></i></a>
+            <a href="https://www.behance.net/dineshkarthi5" class="social-icon" aria-label="Behance" title="Behance"><i
+                class="bi bi-behance"></i></a>
+          </div>
+        </div>
+
+        <!-- ── Right: Visual ── -->
+        <div class="col-lg-6">
+          <div class="hero-visual" data-reveal="zoom" data-delay="2">
+            <div class="avatar-frame">
+              <div class="avatar-ring" aria-hidden="true">
+                <div class="avatar-ring-inner"></div>
+              </div>
+              <img class="avatar-img" src="Dinesh.jpeg" alt="Dinesh — Creative Developer" width="360"
+                height="360" />
+            </div>
+
+            <!-- Floating Chips -->
+            <div class="float-chip chip-a">
+              <span class="chip-icon">⭐</span>
+              <div>
+                <div style="font-size:.7rem;opacity:.6;line-height:1">Rating</div>
+                <div>4.3 / 20+ Reviews</div>
+              </div>
+            </div>
+            <div class="float-chip chip-b">
+              <span class="chip-icon">🚀</span>
+              <div>
+                <div style="font-size:.7rem;opacity:.6;line-height:1">Projects</div>
+                <div>12+ Shipped</div>
+              </div>
+            </div>
+            <div class="float-chip chip-c">
+              <span class="chip-icon">☕</span>
+              <div>
+                <div style="font-size:.7rem;opacity:.6;line-height:1">Coffee Drank</div>
+                <div>∞ Cups</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════
+     SKILLS
+════════════════════════════════════════════════════════════════ -->
+  <section class="skills-section" aria-label="Skills">
+    <div class="container">
+
+      <div class="row mb-5 align-items-end">
+        <div class="col-md-7">
+          <div class="section-eyebrow" data-reveal="fade">Skills & Tools</div>
+          <h2 class="section-title" data-reveal="up" data-delay="1">
+            Built with <span class="accent">precision</span>
+          </h2>
+        </div>
+        <div class="col-md-5">
+          <p class="section-lead ms-md-auto" style="max-width:360px" data-reveal="right" data-delay="2">
+            A carefully curated tech stack refined over 2+ years of shipping production-grade work.
+          </p>
+        </div>
+      </div>
+
+      <div class="skill-grid">
+
+        <!-- Skill Cards -->
+
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="2">
+          <span class="skill-icon">🎨</span>
+          <div class="skill-head">
+            <span class="skill-name">UI / UX Design</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="85"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="1">
+          <span class="bi bi-bootstrap-fill icon-25 text-primary"></span>
+          <div class="skill-head">
+            <span class="skill-name">Bootstrap</span>
+            <span class="skill-pct">95%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="95"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="1">
+          <span class="bi bi-filetype-js icon-25 text-Warning"></span>
+          <div class="skill-head">
+            <span class="skill-name">Javascript</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="85"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="1">
+          <span class="skill-icon">⚛️</span>
+          <div class="skill-head">
+            <span class="skill-name">React.js</span>
+            <span class="skill-pct">95%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="95"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="3">
+          <span class="skill-icon">🟢</span>
+          <div class="skill-head">
+            <span class="skill-name">Node.js / Express.js</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="70"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="1">
+          <span class="skill-icon">🐍</span>
+          <div class="skill-head">
+            <span class="skill-name">Python</span>
+            <span class="skill-pct">82%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="82"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="2">
+          <span class="skill-icon">🗄️</span>
+          <div class="skill-head">
+            <span class="skill-name">MongoDB</span>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="80"></div>
+          </div>
+        </div>
+
+        <div class="glass glass-inset skill-card" data-reveal="up" data-delay="3">
+          <span class="skill-icon">☁️</span>
+          <div class="skill-head">
+            <span class="skill-name">My SQL</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill" data-w="70"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════════════════════════ -->
+  <section class="services-section" aria-label="Services">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <div class="section-eyebrow justify-content-center" data-reveal="fade">What I Offer</div>
+        <h2 class="section-title" data-reveal="up" data-delay="1">
+          Services that <span class="accent">move</span> the needle
+        </h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3" data-reveal="up" data-delay="1">
+          <div class="glass service-card h-100">
+            <div class="service-num">01</div>
+            <div class="service-icon-wrap"><i class="bi bi-code-slash"></i></div>
+            <h5>Web Development</h5>
+            <p>Performant, accessible, and beautifully engineered web applications using modern frameworks.</p>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3" data-reveal="up" data-delay="2">
+          <div class="glass service-card h-100">
+            <div class="service-num">02</div>
+            <div class="service-icon-wrap"><i class="bi bi-phone"></i></div>
+            <h5>App Development</h5>
+            <p>Cross-platform mobile experiences with native-feel interactions and flawless performance.</p>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3" data-reveal="up" data-delay="3">
+          <div class="glass service-card h-100">
+            <div class="service-num">03</div>
+            <div class="service-icon-wrap"><i class="bi bi-bezier2"></i></div>
+            <h5>UI / UX Design</h5>
+            <p>Research-driven interfaces that delight users and convert visitors into loyal customers.</p>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3" data-reveal="up" data-delay="4">
+          <div class="glass service-card h-100">
+            <div class="service-num">04</div>
+            <div class="service-icon-wrap"><i class="bi bi-graph-up"></i></div>
+            <h5>Growth & SEO</h5>
+            <p>Technical SEO, Core Web Vitals optimisation, and analytics strategy that drives real results.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Strip -->
+      <div class="cta-strip mt-5" data-reveal="up">
+        <div class="row align-items-center g-4">
+          <div class="col-md-8">
+            <h3 style="font-family:var(--font-serif);font-weight:700;font-size:1.8rem;color:#fff;margin-bottom:.4rem">
+              Ready to build something extraordinary?
+            </h3>
+            <p style="color:rgba(255,255,255,.75);margin:0;font-size:.95rem">
+              Let's turn your vision into a product people love. First call is always free.
+            </p>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a href="contact.html" class="btn-ghost ripple-host"
+              style="background:#fff;border-color:#fff;color:#0d1420;box-shadow:0 4px 24px rgba(0,0,0,.2)">
+              <i class="bi bi-arrow-right-circle-fill"></i>
+              Start a Project
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════════ -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">Dinesh</div>
+          <p class="footer-tagline">Designer & Software developer.<br>Strong, powerful, growth-oriented brand feel.
+          </p>
+          <div class="social-strip mt-3">
+            <a href="https://github.com/dineshkarthi209-crypto" class="social-icon" aria-label="GitHub"><i
+                class="bi bi-github"></i></a>
+            <a href="www.linkedin.com/in/dineshkumar-arumugam-965335242" class="social-icon" aria-label="LinkedIn"><i
+                class="bi bi-linkedin"></i></a>
+            <a href="https://dribbble.com/Dineshkumar2704" class="social-icon" aria-label="Dribbble"><i
+                class="bi bi-dribbble"></i></a>
+            <a href="https://www.behance.net/dineshkarthi5" class="social-icon" aria-label="Behance"><i
+                class="bi bi-behance"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2 ms-lg-auto">
+          <div class="footer-heading">Pages</div>
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="portfolio.html" class="footer-link">Portfolio</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <div class="footer-heading">Services</div>
+          <span class="footer-link">Web Dev</span>
+          <span class="footer-link">App Dev</span>
+          <span class="footer-link">UI/UX Design</span>
+          <span class="footer-link">SEO</span>
+        </div>
+
+        <div class="col-lg-3">
+          <div class="footer-heading">Contact</div>
+          <p class="footer-link"><i class="bi bi-envelope me-2"></i>dineshkarthi209@gmail.com</p>
+          <p class="footer-link"><i class="bi bi-telephone me-2"></i>+91-9500558896</p>
+          <p class="footer-link"><i class="bi bi-geo-alt me-2"></i>Tirupur, Tamilnadu - India.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-wrap justify-content-between gap-3 align-items-center">
+        <p style="color:var(--clr-text3);font-size:.82rem;margin:0">
+          © 2026 Dinesh. All rights reserved.
+        </p>
+        <p style="color:var(--clr-text3);font-size:.82rem;margin:0">
+          Crafted with <span class="highlight-coral">♥</span> and inspired innovation.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
